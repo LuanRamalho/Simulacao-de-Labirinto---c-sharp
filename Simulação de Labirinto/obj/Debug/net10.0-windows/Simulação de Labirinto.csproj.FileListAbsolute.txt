@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Labirinto\bin\Debug\net10.0-windows\Simulação de Labirinto.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Labirinto\bin\Debug\net10.0-windows\Simulação de Labirinto.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Labirinto\bin\Debug\net10.0-windows\Simulação de Labirinto.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Labirinto\bin\Debug\net10.0-windows\Simulação de Labirinto.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Labirinto\bin\Debug\net10.0-windows\Simulação de Labirinto.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Labirinto\obj\Debug\net10.0-windows\Simulação de Labirinto.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Labirinto\obj\Debug\net10.0-windows\Simulação de Labirinto.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Labirinto\obj\Debug\net10.0-windows\Simulação de Labirinto.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Labirinto\obj\Debug\net10.0-windows\Simulação de Labirinto.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Labirinto\obj\Debug\net10.0-windows\Simulação de Labirinto.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Labirinto\obj\Debug\net10.0-windows\refint\Simulação de Labirinto.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Labirinto\obj\Debug\net10.0-windows\Simulação de Labirinto.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Labirinto\obj\Debug\net10.0-windows\Simulação de Labirinto.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Simulação de Labirinto\obj\Debug\net10.0-windows\ref\Simulação de Labirinto.dll
